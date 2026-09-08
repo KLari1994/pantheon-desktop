@@ -28,7 +28,9 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-    open-pull-requests-limit: 5
+    # Set to 0 to disable scheduled version-update PRs; the project is no
+    # longer actively maintained and each PR would burn CI minutes.
+    open-pull-requests-limit: 0
     labels:
       - "dependencies"
       - "github-actions"
